@@ -1,4 +1,4 @@
 # Roadmap for Laravel v12
-- [ ] [Create React Project](./createapp)
+- [x] [Create Laravel Project](./createapp)
 - [ ] Create Components
 - [ ] Create routing
